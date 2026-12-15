@@ -10,11 +10,12 @@ This project uses Power BI to analyze an online courses dataset obtained from Ka
 
 # Project Objectives
 
-- Analyze the popularity of different online course categories.
-- Identify popular course types and specializations.
-- Explore course distribution by language and sub-category.
-- Analyze frequently demanded skills in online courses.
-- Present data insights through interactive visualizations.
+Analyse course distribution and average views by category, sub-category and language
+Identify popular course types and the most commonly taught skills in each category
+Examine language distribution, and language preferences for the top 5 categories
+Study the impact of subtitles, course duration (60 hrs/month; 200 hrs flexible) and skill variety on views
+Identify the top 3 instructors per category and sub-category by rating (static visual)
+Present all insights through an interactive Power BI dashboard with category-wise drill-dow
 
 # Tools & Technologies
 
